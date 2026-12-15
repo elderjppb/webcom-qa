@@ -1,0 +1,19 @@
+{
+  "name": "webcom-qa",
+  "version": "1.0.0",
+  "description": "Testes automatizados do WebCom (automationexercise.com) com Cypress",
+  "scripts": {
+    "test": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "testes automatizados",
+    "e2e",
+    "api",
+    "webcom"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}

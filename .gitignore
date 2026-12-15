@@ -1,0 +1,11 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+performance/resultado*.jtl
+performance/dashboard/
+performance/temp/
+temp/
+jmeter.log
+.DS_Store
+Thumbs.db
